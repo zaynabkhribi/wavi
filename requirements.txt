@@ -1,0 +1,10 @@
+mediapipe
+opencv-contrib-python
+numpy
+torch
+scikit-learn
+matplotlib
+streamlit
+pytest
+pandas
+pyarrow
