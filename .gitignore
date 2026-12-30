@@ -6,3 +6,5 @@ data/
 *.zip
 models/*.task
 *_12.*
+*_base.pt
+*_250.*
