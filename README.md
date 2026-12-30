@@ -8,7 +8,7 @@ Wavi reconnaît des signes isolés de la langue des signes américaine (ASL) à 
 
 - Flux caméra ou fichier vidéo
 - Détection et suivi des mains et du haut du corps avec MediaPipe
-- Reconnaissance d'un ensemble limité d'environ 30 signes par un GRU bidirectionnel
+- Reconnaissance d'un ensemble limité de 30 signes par un GRU bidirectionnel
 - Phrase générée en local par Gemma 3 4B (Ollama), avec des règles en secours
 - Bouton de lecture vocale
 - Mode entraînement, historique, export TXT et SRT
@@ -16,7 +16,7 @@ Wavi reconnaît des signes isolés de la langue des signes américaine (ASL) à 
 ## Installation (Windows, Python 3.11)
 
 ```powershell
-git clone https://github.com/VOTRE_COMPTE/wavi.git
+git clone https://github.com/zaynabkhribi/wavi.git
 cd wavi
 py -3.11 -m venv .venv
 .\.venv\Scripts\Activate.ps1
@@ -56,6 +56,12 @@ Liste des signes reconnus :
 python -c "import json; print(', '.join(json.load(open('models/signs.json'))))"
 ```
 
+## Signes reconnus
+
+apple, bad, bed, book, bye, car, cat, dad, dog, drink, fine, food, go, happy, hello, home, hungry, look, milk, mom, no, please, sad, sleep, thankyou, wait, water, where, who, yes
+
+La liste contient aussi la classe "rien" (aucun signe).
+
 ## Fonctionnement
 
 ```text
@@ -83,7 +89,7 @@ Pour reproduire l'entraînement, exécutez le notebook du dossier `notebooks/` s
 
 ## Résultats
 
-| Évaluation | 250 signes (essai) | Environ 30 signes (version retenue) |
+| Évaluation | 250 signes (essai) | 30 signes (version retenue) |
 | --- | --- | --- |
 | Test Kaggle, 3 signeurs jamais vus | 0,677 | 0,870 |
 | Webcam, premier choix | 13 / 30 | 24 / 30 |
